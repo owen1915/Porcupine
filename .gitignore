@@ -40,6 +40,7 @@ Thumbs.db
 
 # Token files
 token.pickle
+credentials.json
 
 # Data files
 jarvis_data.json
